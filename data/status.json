@@ -1,8 +1,4 @@
 {
-  "yt": {
-    "since": "2026-12-08T03:43:54Z",
-    "error": "YouTube channels: 500 Internal error encountered."
-  },
   "ig": {
     "since": "2026-12-01T14:12:26Z",
     "error": "Instagram: 400 Unsupported get request. Object with ID '17841414417756373' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API do"
